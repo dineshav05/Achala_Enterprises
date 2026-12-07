@@ -1147,12 +1147,12 @@ document.addEventListener("DOMContentLoaded", () => {
     </div>
 </section>
 
-<!-- Dynamic Dark Trust & Institutional Authority Section -->
+<!-- Dynamic Dark Trust & Institutional Authority Section (With Animated Counters) -->
 <section id="trust-badges" class="py-16 sm:py-20 bg-slate-950 text-white px-4 sm:px-6 lg:px-8 border-y border-slate-800 relative overflow-hidden select-none">
     
-    <!-- Subtle Animated Ambient Glows -->
-    <div id="trust-glow-left" class="absolute -top-24 left-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none transition-colors duration-500"></div>
-    <div id="trust-glow-right" class="absolute -bottom-24 right-1/4 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl pointer-events-none transition-colors duration-500"></div>
+    <!-- Subtle Ambient Glows -->
+    <div class="absolute -top-24 left-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 right-1/4 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
     <div class="max-w-7xl mx-auto relative z-10 space-y-10">
 
@@ -1175,13 +1175,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
             <!-- Card 1: Zero-IT Deployment -->
             <button type="button" data-trust-index="0"
-                class="trust-card text-left p-5 rounded-2xl bg-slate-900/90 border border-amber-400/60 ring-2 ring-amber-400/20 shadow-xl transition-all duration-300 hover:-translate-y-1 focus:outline-none group cursor-pointer">
+                class="trust-card text-left p-5 rounded-2xl bg-slate-900/95 border border-amber-400/60 ring-2 ring-amber-400/20 shadow-xl transition-all duration-300 hover:-translate-y-1 focus:outline-none group cursor-pointer">
                 <div class="flex items-center justify-between gap-2 mb-4">
                     <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 text-amber-300 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
                         ⚡
                     </div>
                     <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30">
-                        Browser-First
+                        <span class="trust-counter" data-target="60" data-suffix="s">0s</span> Reset
                     </span>
                 </div>
                 <h3 class="text-sm font-black text-white uppercase tracking-tight">
@@ -1200,7 +1200,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         🔒
                     </div>
                     <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-sky-400/15 text-sky-300 border border-sky-400/30">
-                        Privacy-First
+                        <span class="trust-counter" data-target="100" data-suffix="%">0%</span> Local-First
                     </span>
                 </div>
                 <h3 class="text-sm font-black text-white uppercase tracking-tight">
@@ -1219,7 +1219,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         🌿
                     </div>
                     <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-400/15 text-emerald-300 border border-emerald-400/30">
-                        Pure Botanicals
+                        <span class="trust-counter" data-target="3" data-suffix=" Pillars">0 Pillars</span>
                     </span>
                 </div>
                 <h3 class="text-sm font-black text-white uppercase tracking-tight">
@@ -1238,7 +1238,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         🏆
                     </div>
                     <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-indigo-400/15 text-indigo-300 border border-indigo-400/30">
-                        Proven Craft
+                        <span class="trust-counter" data-target="20" data-suffix="+ Yrs">0+ Yrs</span>
                     </span>
                 </div>
                 <h3 class="text-sm font-black text-white uppercase tracking-tight">
@@ -1254,7 +1254,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <!-- Dynamic Detail Bar (Updates on Click/Hover) -->
         <div id="trust-detail-panel" class="bg-slate-900/95 border border-slate-800 rounded-2xl p-5 sm:p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-xl transition-all duration-300">
             <div class="space-y-1 max-w-3xl">
-                <div class="flex items-center gap-2">
+                <div class="flex items-center gap-2 flex-wrap">
                     <span id="trust-detail-badge" class="text-[10px] font-black uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/30">
                         Zero-IT Deployment
                     </span>
@@ -1329,17 +1329,47 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     ];
 
+    const section = document.getElementById("trust-badges");
     const cards = Array.from(document.querySelectorAll("#trust-badges .trust-card"));
     const dots = Array.from(document.querySelectorAll("#trust-badges .trust-dot"));
+    const counters = Array.from(document.querySelectorAll("#trust-badges .trust-counter"));
     const detailBadge = document.getElementById("trust-detail-badge");
     const detailMetric = document.getElementById("trust-detail-metric");
     const detailCopy = document.getElementById("trust-detail-copy");
     const prevBtn = document.getElementById("trust-prev");
     const nextBtn = document.getElementById("trust-next");
 
-    if (!cards.length || !detailBadge || !detailMetric || !detailCopy) return;
+    if (!section || !cards.length || !detailBadge || !detailMetric || !detailCopy) return;
 
     let activeIdx = 0;
+    let hasAnimatedCounters = false;
+
+    function animateCounters() {
+        if (hasAnimatedCounters) return;
+        hasAnimatedCounters = true;
+
+        counters.forEach((el) => {
+            const target = parseInt(el.getAttribute("data-target") || "0", 10);
+            const suffix = el.getAttribute("data-suffix") || "";
+            const duration = 900;
+            const startTime = performance.now();
+
+            function step(now) {
+                const progress = Math.min((now - startTime) / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+                const current = Math.round(eased * target);
+                el.textContent = current + suffix;
+
+                if (progress < 1) {
+                    requestAnimationFrame(step);
+                } else {
+                    el.textContent = target + suffix;
+                }
+            }
+
+            requestAnimationFrame(step);
+        });
+    }
 
     function renderActive(index) {
         activeIdx = (index + trustData.length) % trustData.length;
@@ -1382,6 +1412,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (prevBtn) prevBtn.addEventListener("click", () => renderActive(activeIdx - 1));
     if (nextBtn) nextBtn.addEventListener("click", () => renderActive(activeIdx + 1));
+
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        animateCounters();
+                        observer.disconnect();
+                    }
+                });
+            },
+            { threshold: 0.25 }
+        );
+        observer.observe(section);
+    } else {
+        animateCounters();
+    }
 })();
 </script>
     
