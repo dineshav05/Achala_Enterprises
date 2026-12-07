@@ -566,6 +566,342 @@
     </div>
 </section>
 
+<!-- Tri-Core Ecosystem: Mobile-Friendly Tabbed + Swipeable Carousel -->
+<section id="tri-core-ecosystem" class="py-16 md:py-24 bg-slate-50 px-4 sm:px-6 lg:px-8 border-t border-slate-200 overflow-hidden">
+    <div class="max-w-7xl mx-auto">
+
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-10">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-xs font-extrabold uppercase tracking-wider mb-4 shadow-xs">
+                ✦ Three Pillars • One Unified Ecosystem
+            </span>
+            <h2 class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+                Built for Schools, Clinics &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-600 to-orange-600">Conscious Homes.</span>
+            </h2>
+            <p class="mt-4 text-sm sm:text-lg text-slate-600 leading-relaxed font-medium">
+                Swipe or tap a pillar below to explore how we support classrooms, clinical clarity, and wildcrafted Ayurvedic wellness.
+            </p>
+        </div>
+
+        <!-- Mobile & Desktop Pillar Selector Tabs (Prevents Missing Health-Tech & Ayurveda) -->
+        <div class="max-w-4xl mx-auto mb-6">
+            <div class="grid grid-cols-3 gap-2 sm:gap-3 bg-white p-2 rounded-2xl border border-slate-200 shadow-xs" role="tablist" aria-label="Achala Three Pillars">
+                <button type="button" data-pillar-tab="0" role="tab" aria-selected="true"
+                    class="pillar-tab py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold transition-all bg-slate-950 text-white shadow-xs flex flex-col sm:flex-row items-center justify-center gap-1 cursor-pointer">
+                    <span>🎓</span>
+                    <span>1. EdTech Hub</span>
+                </button>
+                <button type="button" data-pillar-tab="1" role="tab" aria-selected="false"
+                    class="pillar-tab py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold transition-all text-slate-600 hover:bg-sky-50 hover:text-sky-800 flex flex-col sm:flex-row items-center justify-center gap-1 cursor-pointer">
+                    <span>🩺</span>
+                    <span>2. Digital Vaidya</span>
+                </button>
+                <button type="button" data-pillar-tab="2" role="tab" aria-selected="false"
+                    class="pillar-tab py-2.5 px-3 rounded-xl text-xs sm:text-sm font-extrabold transition-all text-slate-600 hover:bg-emerald-50 hover:text-emerald-800 flex flex-col sm:flex-row items-center justify-center gap-1 cursor-pointer">
+                    <span>🌿</span>
+                    <span>3. Organics</span>
+                </button>
+            </div>
+
+            <!-- Visual Progress Bar -->
+            <div class="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden mt-3">
+                <div id="pillar-progress-bar" class="h-full w-1/3 bg-gradient-to-r from-amber-500 via-sky-500 to-emerald-500 transition-all duration-300 rounded-full"></div>
+            </div>
+        </div>
+
+        <!-- Carousel Track (Native Touch Swipe + Peek of Adjacent Card on Desktop) -->
+        <div class="relative max-w-5xl mx-auto">
+            <div id="pillar-snap-track"
+                class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth gap-5 pb-4 no-scrollbar"
+                style="scrollbar-width: none;">
+
+                <!-- SLIDE 1: PILLAR I - NEURAL ED-TECH & PHYGITAL HUB -->
+                <article class="pillar-slide snap-center shrink-0 w-full md:w-[92%] bg-white rounded-3xl shadow-xl border border-slate-200/90 p-6 sm:p-10 relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-slate-900 to-amber-600"></div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="inline-flex items-center gap-2 text-[11px] font-extrabold text-amber-900 uppercase tracking-widest bg-amber-100 px-3 py-1 rounded-full">
+                                    🎓 Pillar I • Schools &amp; NEP/DPDP Ready
+                                </span>
+                                <span class="text-[11px] font-bold text-slate-400">1 of 3</span>
+                            </div>
+
+                            <h3 class="text-2xl sm:text-3xl font-black text-slate-900 leading-snug">
+                                Neural Ed-Tech &amp; Phygital Hub
+                            </h3>
+
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed font-medium">
+                                Recovers lost classroom time, eases teacher workload, and pairs life-skills workbooks with browser-based tools—with zero heavy IT setup.
+                            </p>
+
+                            <div class="space-y-3 border-t border-slate-100 pt-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                <p class="flex items-start gap-2.5">
+                                    <span class="text-amber-600 font-black mt-0.5 shrink-0">✓</span>
+                                    <span><strong class="text-slate-900">What We Solve:</strong> Stops post-break restlessness, cuts manual report and assessment prep, and simplifies NCF/HPC and child-data compliance.</span>
+                                </p>
+                                <p class="flex items-start gap-2.5">
+                                    <span class="text-amber-600 font-black mt-0.5 shrink-0">✓</span>
+                                    <span><strong class="text-slate-900">How We Solve It:</strong> Combines screen-free life-skills workbooks with 60-second somatic resets, 30-second voice-to-HPC teacher workflows, and clear analytics.</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Visual Preview Card -->
+                        <div class="lg:col-span-5 bg-amber-50/80 border border-amber-200/70 rounded-2xl p-6 flex flex-col justify-between h-full">
+                            <div class="space-y-2">
+                                <div class="text-xs font-extrabold uppercase tracking-wider text-amber-900">Classroom &amp; Leadership Suite</div>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    60-sec somatic resets, 30-sec voice-to-HPC copilot, and 3-day complimentary school pilots.
+                                </p>
+                            </div>
+                            <div class="mt-6 space-y-2.5">
+                                <a href="#education" class="w-full py-3 px-5 rounded-xl bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm text-center flex items-center justify-center gap-2 transition">
+                                    <span>Explore EdTech Suite</span>
+                                    <span>→</span>
+                                </a>
+                                <button type="button" data-goto-pillar="1" class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-sky-50 text-sky-800 border border-sky-200 font-bold text-xs text-center flex items-center justify-center gap-1.5 transition cursor-pointer">
+                                    <span>Next: Achala Digital Vaidya (Health-Tech)</span>
+                                    <span>→</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SLIDE 2: PILLAR II - ACHALA DIGITAL VAIDYA -->
+                <article class="pillar-slide snap-center shrink-0 w-full md:w-[92%] bg-white rounded-3xl shadow-xl border border-sky-200/80 p-6 sm:p-10 relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-sky-600 to-teal-600"></div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="inline-flex items-center gap-2 text-[11px] font-extrabold text-sky-900 uppercase tracking-widest bg-sky-100 px-3 py-1 rounded-full">
+                                    🩺 Pillar II • Ortho &amp; Clinical AI
+                                </span>
+                                <span class="text-[11px] font-bold text-slate-400">2 of 3</span>
+                            </div>
+
+                            <h3 class="text-2xl sm:text-3xl font-black text-slate-900 leading-snug">
+                                Achala Digital Vaidya <span class="text-xs font-extrabold text-sky-800 bg-sky-100 px-2 py-0.5 rounded ml-1 align-middle">Ortho Edition</span>
+                            </h3>
+
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed font-medium">
+                                Turns complex medical reports, MRIs, and joint or trauma concerns into clear step-by-step guidance—combining clinical clarity with regional language access and kitchen Ayurveda.
+                            </p>
+
+                            <div class="space-y-3 border-t border-slate-100 pt-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                <p class="flex items-start gap-2.5">
+                                    <span class="text-sky-600 font-black mt-0.5 shrink-0">✓</span>
+                                    <span><strong class="text-slate-900">What We Solve:</strong> Stops patients and families from feeling lost in dense clinical jargon, scans, and post-injury or orthopaedic uncertainty.</span>
+                                </p>
+                                <p class="flex items-start gap-2.5">
+                                    <span class="text-sky-600 font-black mt-0.5 shrink-0">✓</span>
+                                    <span><strong class="text-slate-900">How We Solve It:</strong> Pairs clear clinical report breakdowns and trauma/symptom triage with practical kitchen Ayurveda habits and local-language clarity.</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Visual Preview Card -->
+                        <div class="lg:col-span-5 bg-sky-50/80 border border-sky-200/70 rounded-2xl p-6 flex flex-col justify-between h-full">
+                            <div class="space-y-2">
+                                <div class="text-xs font-extrabold uppercase tracking-wider text-sky-900">Dual-Engine Clinical + Heritage</div>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    Trauma triage, scan &amp; report clarity, regional language support, and the 7-day bio-absorption challenge.
+                                </p>
+                            </div>
+                            <div class="mt-6 space-y-2.5">
+                                <a href="#digital-vaidya" class="w-full py-3 px-5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs sm:text-sm text-center flex items-center justify-center gap-2 transition">
+                                    <span>Explore Digital Vaidya</span>
+                                    <span>→</span>
+                                </a>
+                                <button type="button" data-goto-pillar="2" class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-emerald-50 text-emerald-800 border border-emerald-200 font-bold text-xs text-center flex items-center justify-center gap-1.5 transition cursor-pointer">
+                                    <span>Next: Achala Organics &amp; IMC Ayurveda</span>
+                                    <span>→</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SLIDE 3: PILLAR III - ACHALA ORGANICS & IMC AYURVEDA -->
+                <article class="pillar-slide snap-center shrink-0 w-full md:w-[92%] bg-white rounded-3xl shadow-xl border border-emerald-200/80 p-6 sm:p-10 relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute top-0 inset-x-0 h-2 bg-gradient-to-r from-emerald-600 to-teal-700"></div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="inline-flex items-center gap-2 text-[11px] font-extrabold text-emerald-900 uppercase tracking-widest bg-emerald-100 px-3 py-1 rounded-full">
+                                    🌿 Pillar III • Wildcrafted Wellness
+                                </span>
+                                <span class="text-[11px] font-bold text-slate-400">3 of 3</span>
+                            </div>
+
+                            <h3 class="text-2xl sm:text-3xl font-black text-slate-900 leading-snug">
+                                Achala Organics &amp; IMC Ayurveda
+                            </h3>
+
+                            <p class="text-slate-600 text-sm sm:text-base leading-relaxed font-medium">
+                                Brings 100% raw, wildcrafted botanical formulations and Ayurvedic daily routines into modern homes to support joint comfort, energy, and deep immunity.
+                            </p>
+
+                            <div class="space-y-3 border-t border-slate-100 pt-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                <p class="flex items-start gap-2.5">
+                                    <span class="text-emerald-600 font-black mt-0.5 shrink-0">✓</span>
+                                    <span><strong class="text-slate-900">What We Solve:</strong> Addresses everyday stiffness, fatigue, and lifestyle imbalances without relying on synthetic shortcuts or unclear labels.</span>
+                                </p>
+                                <p class="flex items-start gap-2.5">
+                                    <span class="text-emerald-600 font-black mt-0.5 shrink-0">✓</span>
+                                    <span><strong class="text-slate-900">How We Solve It:</strong> Delivers ethically sourced, unadulterated herbal remedies and bio-absorption habits that support natural recovery.</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Visual Preview Card -->
+                        <div class="lg:col-span-5 bg-emerald-50/80 border border-emerald-200/70 rounded-2xl p-6 flex flex-col justify-between h-full">
+                            <div class="space-y-2">
+                                <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-900">Pure Elements &amp; Heritage Living</div>
+                                <p class="text-xs text-slate-600 leading-relaxed">
+                                    100% raw, wildcrafted herbal formulations and natural routines designed for daily vitality.
+                                </p>
+                            </div>
+                            <div class="mt-6 space-y-2.5">
+                                <a href="#organic-products" class="w-full py-3 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm text-center flex items-center justify-center gap-2 transition">
+                                    <span>Explore Ayurveda Store</span>
+                                    <span>→</span>
+                                </a>
+                                <button type="button" data-goto-pillar="0" class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-amber-50 text-amber-900 border border-amber-200 font-bold text-xs text-center flex items-center justify-center gap-1.5 transition cursor-pointer">
+                                    <span>Back to Pillar I: Neural EdTech Hub</span>
+                                    <span>↺</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Accessible Prev / Next Bar Below Track -->
+            <div class="mt-5 flex items-center justify-between gap-4">
+                <span class="text-xs font-semibold text-slate-500">
+                    Tip: Tap tabs above, swipe cards, or use Next/Previous.
+                </span>
+                <div class="flex items-center gap-2">
+                    <button type="button" id="pillar-prev-btn"
+                        class="px-4 py-2 rounded-xl bg-white hover:bg-slate-100 text-slate-800 border border-slate-200 text-xs font-extrabold transition cursor-pointer">
+                        ← Prev
+                    </button>
+                    <button type="button" id="pillar-next-btn"
+                        class="px-4 py-2 rounded-xl bg-slate-950 hover:bg-slate-800 text-white text-xs font-extrabold transition cursor-pointer">
+                        Next Pillar →
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script>
+(function () {
+    const track = document.getElementById("pillar-snap-track");
+    const slides = Array.from(document.querySelectorAll("#pillar-snap-track .pillar-slide"));
+    const tabs = Array.from(document.querySelectorAll("#tri-core-ecosystem .pillar-tab"));
+    const progressBar = document.getElementById("pillar-progress-bar");
+    const prevBtn = document.getElementById("pillar-prev-btn");
+    const nextBtn = document.getElementById("pillar-next-btn");
+    const jumpButtons = Array.from(document.querySelectorAll("#tri-core-ecosystem [data-goto-pillar]"));
+
+    if (!track || !slides.length) return;
+
+    const activeTabClasses = ["bg-slate-950", "text-white", "shadow-xs"];
+    const inactiveTabClasses = ["text-slate-600", "hover:bg-slate-100"];
+
+    function setActiveUI(index) {
+        const safeIndex = Math.max(0, Math.min(index, slides.length - 1));
+
+        tabs.forEach((tab, idx) => {
+            const isSelected = idx === safeIndex;
+            tab.setAttribute("aria-selected", String(isSelected));
+            tab.classList.remove(...activeTabClasses, ...inactiveTabClasses);
+            if (isSelected) {
+                tab.classList.add(...activeTabClasses);
+            } else {
+                tab.classList.add(...inactiveTabClasses);
+            }
+        });
+
+        if (progressBar) {
+            progressBar.style.width = ((safeIndex + 1) / slides.length) * 100 + "%";
+        }
+    }
+
+    function goToPillar(index) {
+        const safeIndex = ((index % slides.length) + slides.length) % slides.length;
+        const targetSlide = slides[safeIndex];
+        if (!targetSlide) return;
+
+        track.scrollTo({
+            left: targetSlide.offsetLeft - track.offsetLeft,
+            behavior: "smooth"
+        });
+        setActiveUI(safeIndex);
+    }
+
+    tabs.forEach((tab, idx) => {
+        tab.addEventListener("click", () => goToPillar(idx));
+    });
+
+    jumpButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+            const targetIdx = parseInt(btn.getAttribute("data-goto-pillar") || "0", 10);
+            goToPillar(targetIdx);
+        });
+    });
+
+    if (prevBtn) {
+        prevBtn.addEventListener("click", () => {
+            const current = getClosestSlideIndex();
+            goToPillar(current - 1);
+        });
+    }
+
+    if (nextBtn) {
+        nextBtn.addEventListener("click", () => {
+            const current = getClosestSlideIndex();
+            goToPillar(current + 1);
+        });
+    }
+
+    function getClosestSlideIndex() {
+        const scrollLeft = track.scrollLeft;
+        let closestIdx = 0;
+        let minDistance = Infinity;
+
+        slides.forEach((slide, idx) => {
+            const slideOffset = slide.offsetLeft - track.offsetLeft;
+            const dist = Math.abs(scrollLeft - slideOffset);
+            if (dist < minDistance) {
+                minDistance = dist;
+                closestIdx = idx;
+            }
+        });
+
+        return closestIdx;
+    }
+
+    let scrollTimeout;
+    track.addEventListener("scroll", () => {
+        clearTimeout(scrollTimeout);
+        scrollTimeout = setTimeout(() => {
+            setActiveUI(getClosestSlideIndex());
+        }, 80);
+    }, { passive: true });
+
+    setActiveUI(0);
+})();
+</script>
 
 <!-- Tri-Core Ecosystem Navigation & Section Split (Aesthetically Enhanced) -->
 <!-- <section id="tri-core-ecosystem" class="py-16 md:py-24 bg-gradient-to-b from-slate-50 via-white to-slate-50 px-4 sm:px-6 lg:px-8 border-t border-slate-200">
