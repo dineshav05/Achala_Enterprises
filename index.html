@@ -107,78 +107,145 @@
 
 
 <!-- Products & Services Marquee Ticker Section -->
-<section class="w-full bg-slate-50 border-y border-slate-200 py-2.5 sm:py-3 overflow-hidden">
+<section class="w-full bg-slate-50 border-y border-slate-200 py-2.5 sm:py-3 overflow-hidden" aria-label="Products and Services Ticker">
     <div class="max-w-7xl mx-auto flex items-center px-3 sm:px-6 lg:px-8">
         
         <!-- Sticky "Products & Services" Badge Header -->
         <div class="z-20 flex items-center gap-2 bg-[#d97757] text-white px-3 sm:px-4 py-2 rounded-lg font-semibold text-xs sm:text-sm shadow-md shrink-0">
             <span class="flex h-2 w-2 rounded-full bg-white animate-ping"></span>
-            <span class="whitespace-nowrap">Products & Services</span>
+            <span class="whitespace-nowrap">Products &amp; Services</span>
         </div>
 
-        <!-- Scrolling Ticker Container with Left Gradient Mask -->
+        <!-- Scrolling Ticker Container -->
         <div class="overflow-hidden relative w-full flex items-center ml-2 sm:ml-4">
-            <div class="animate-marquee flex items-center gap-4 sm:gap-6 whitespace-nowrap">
-                
-                <!-- Item 1: EdTech Solution -->
-                <div class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
-                    <img src="image/cognition.png" alt="Cognitve" class="w-10 h-10 rounded-lg object-cover">
-                    <div class="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center text-amber-700 font-bold text-xs">💻</div>
-                    <div>
-                        <h4 class="text-xs font-bold text-slate-900">EdTech: AI Cognitive run 10 second passive room audit...</h4>
-                        <p class="text-[10px] text-slate-500 flex items-center gap-1 mt-0.5">
-                            <span>📅</span> July 26, 2026
-                        </p>
-                    </div>
-                </div>
+            <div class="animate-marquee flex items-center gap-4 sm:gap-6 whitespace-nowrap hover:[animation-play-state:paused]">
 
-                <!-- Item 2: Digital Vaidya / Healthcare -->
-                <div class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
-                    <img src="image/orthopedic.png" alt="Orthopedic" class="w-10 h-10 rounded-lg object-cover">
-                    <div class="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-blue-700 font-bold text-xs">🩺</div>
-                    <div>
-                        <h4 class="text-xs font-bold text-slate-900">HealthTech Digital Vaidya: Dual AI Clinical Dossier...</h4>
-                        <p class="text-[10px] text-slate-500 flex items-center gap-1 mt-0.5">
-                            <span>📅</span> August 15, 2026
-                        </p>
-                    </div>
-                </div>
+                <!-- ================= SET 1: LIVE SERVICES ================= -->
 
-                <!-- Item 3: Wellness & Organics -->
-                <div class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
-                    <img src="image/AIreader.png" alt="AIReader" class="w-10 h-10 rounded-lg object-cover">
-                    <div class="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-700 font-bold text-xs">🌿</div>
+                <!-- Item 1: Achala Anvikshiki Lab (AAL) -->
+                <a href="https://aal.achalaenterprises.in" target="_blank" rel="noopener noreferrer"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <div class="w-9 h-9 rounded-lg bg-slate-900 flex items-center justify-center text-amber-400 font-bold text-sm shrink-0">🎯</div>
                     <div>
-                        <h4 class="text-xs font-bold text-slate-900">EdTech: Adaptive E Reader client side visual tracking...</h4>
-                        <p class="text-[10px] text-slate-500 flex items-center gap-1 mt-0.5">
-                            <span>📅</span> July 7, 2026
+                        <h4 class="text-xs font-bold text-slate-900">Achala Anvikshiki Lab (AAL): Zero-Login Phygital Why Wall (UPSC, KPSC, NEET, JEE &amp; Tech)</h4>
+                        <p class="text-[10px] text-emerald-700 font-semibold flex items-center gap-1.5 mt-0.5">
+                            <span>🟢 Live Now</span>
+                            <span class="text-slate-400">•</span>
+                            <span class="text-slate-500 font-normal">aal.achalaenterprises.in ↗</span>
                         </p>
                     </div>
-                </div>
+                </a>
 
-                <!-- Seamless Loop Duplicate Items -->
-                <div class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
-                    <img src="image/kinetic-energy.png" alt="Kinetic" class="w-10 h-10 rounded-lg object-cover">
-                    <div class="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center text-amber-700 font-bold text-xs">💻</div>
+                <!-- Item 2: Achala Saarathi (K-12 NEP & DPDP Suite) -->
+                <a href="#contact"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <div class="w-9 h-9 rounded-lg bg-sky-50 flex items-center justify-center text-sky-700 font-bold text-sm shrink-0">🏫</div>
                     <div>
-                        <h4 class="text-xs font-bold text-slate-900">EdTech: Kinetic Energy burn off post restlessness...</h4>
-                        <p class="text-[10px] text-slate-500 flex items-center gap-1 mt-0.5">
-                            <span>📅</span> July 26, 2026
+                        <h4 class="text-xs font-bold text-slate-900">Achala Saarathi: 5-Module K–12 Voice-to-HPC, Why Wall &amp; DPDP 2027 Compliance Suite</h4>
+                        <p class="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                            <span>📅 Term-2 Founding Pilot (Jan–Mar 2027)</span>
                         </p>
                     </div>
-                </div>
+                </a>
 
-                <!-- Seamless Loop Duplicate Items -->
-                <div class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
-                    <img src="image/oil.png" alt="Ayurveda" class="w-10 h-10 rounded-lg object-cover">
-                    <div class="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center text-amber-700 font-bold text-xs">💻</div>
+                <!-- Item 3: NEP Life Skills & IKS Workbooks -->
+                <a href="#contact"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <div class="w-9 h-9 rounded-lg bg-amber-50 flex items-center justify-center text-amber-700 font-bold text-sm shrink-0">📘</div>
                     <div>
-                        <h4 class="text-xs font-bold text-slate-900">Ayurveda Products: Where Ancient Ayurveda meets Modern Science...</h4>
-                        <p class="text-[10px] text-slate-500 flex items-center gap-1 mt-0.5">
-                            <span>📅</span> Sep 24, 2026
+                        <h4 class="text-xs font-bold text-slate-900">NEP Workbooks: Modern Hanuman (Gr 3–6) &amp; Bhagvad Gita Saara (Gr 6–10)</h4>
+                        <p class="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                            <span>✨ AY 2027–28 IKS &amp; SEL Curriculum</span>
                         </p>
                     </div>
-                </div>
+                </a>
+
+                <!-- Item 4: HealthTech — Digital Vaidya -->
+                <a href="#contact"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <img src="image/orthopedic.png" alt="Digital Vaidya" class="w-9 h-9 rounded-lg object-cover shrink-0">
+                    <div class="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-blue-700 font-bold text-xs shrink-0">🩺</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-900">HealthTech Digital Vaidya: Dual AI Clinical Dossier &amp; Holistic Care</h4>
+                        <p class="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                            <span>🏥 Clinics &amp; Practitioners</span>
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Item 5: Ayurveda & Wellness Products -->
+                <a href="#contact"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <img src="image/oil.png" alt="Ayurveda Products" class="w-9 h-9 rounded-lg object-cover shrink-0">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-700 font-bold text-xs shrink-0">🌿</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-900">Ayurveda Products: Where Ancient Ayurveda Meets Modern Science</h4>
+                        <p class="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                            <span>🌱 Conscious Homes &amp; Wellness</span>
+                        </p>
+                    </div>
+                </a>
+
+                <!-- ================= SET 2: SEAMLESS LOOP DUPLICATE ================= -->
+
+                <a href="https://aal.achalaenterprises.in" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <div class="w-9 h-9 rounded-lg bg-slate-900 flex items-center justify-center text-amber-400 font-bold text-sm shrink-0">🎯</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-900">Achala Anvikshiki Lab (AAL): Zero-Login Phygital Why Wall (UPSC, KPSC, NEET, JEE &amp; Tech)</h4>
+                        <p class="text-[10px] text-emerald-700 font-semibold flex items-center gap-1.5 mt-0.5">
+                            <span>🟢 Live Now</span>
+                            <span class="text-slate-400">•</span>
+                            <span class="text-slate-500 font-normal">aal.achalaenterprises.in ↗</span>
+                        </p>
+                    </div>
+                </a>
+
+                <a href="#contact" aria-hidden="true" tabindex="-1"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <div class="w-9 h-9 rounded-lg bg-sky-50 flex items-center justify-center text-sky-700 font-bold text-sm shrink-0">🏫</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-900">Achala Saarathi: 5-Module K–12 Voice-to-HPC, Why Wall &amp; DPDP 2027 Compliance Suite</h4>
+                        <p class="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                            <span>📅 Term-2 Founding Pilot (Jan–Mar 2027)</span>
+                        </p>
+                    </div>
+                </a>
+
+                <a href="#contact" aria-hidden="true" tabindex="-1"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <div class="w-9 h-9 rounded-lg bg-amber-50 flex items-center justify-center text-amber-700 font-bold text-sm shrink-0">📘</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-900">NEP Workbooks: Modern Hanuman (Gr 3–6) &amp; Bhagvad Gita Saara (Gr 6–10)</h4>
+                        <p class="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                            <span>✨ AY 2027–28 IKS &amp; SEL Curriculum</span>
+                        </p>
+                    </div>
+                </a>
+
+                <a href="#contact" aria-hidden="true" tabindex="-1"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <img src="image/orthopedic.png" alt="" class="w-9 h-9 rounded-lg object-cover shrink-0">
+                    <div class="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-blue-700 font-bold text-xs shrink-0">🩺</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-900">HealthTech Digital Vaidya: Dual AI Clinical Dossier &amp; Holistic Care</h4>
+                        <p class="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                            <span>🏥 Clinics &amp; Practitioners</span>
+                        </p>
+                    </div>
+                </a>
+
+                <a href="#contact" aria-hidden="true" tabindex="-1"
+                   class="flex items-center gap-2.5 bg-white px-3 py-2 rounded-xl border border-slate-200 shadow-xs hover:border-amber-500 transition cursor-pointer shrink-0">
+                    <img src="image/oil.png" alt="" class="w-9 h-9 rounded-lg object-cover shrink-0">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-700 font-bold text-xs shrink-0">🌿</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-900">Ayurveda Products: Where Ancient Ayurveda Meets Modern Science</h4>
+                        <p class="text-[10px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                            <span>🌱 Conscious Homes &amp; Wellness</span>
+                        </p>
+                    </div>
+                </a>
 
             </div>
         </div>
